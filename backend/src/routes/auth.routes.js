@@ -6,26 +6,26 @@ const { JWT_SECRET, verifyToken } = require('../middleware/auth.middleware');
 const router = express.Router();
 
 // In-memory user database (replace with real database in production)
-// Default password for all users: "opti2024"
+// Default password for all users: "Optimotion@2026"
 const users = [
   {
     id: 1,
     username: 'admin',
-    password: '$2b$10$ydP7HPWBQ0EPjlDicF3ZjOXQCAQBmihZtNNuL9tvrf2O2hF4VbXYy', // opti2024
+    password: '$2b$10$Fh4j6cfT.3R1qnBq6GhvX.3MaLPyRuWo40ZQiFNuJ/yYvijwONxya', // Optimotion@2026
     role: 'admin',
     name: 'Admin User'
   },
   {
     id: 2,
     username: 'operator',
-    password: '$2b$10$ydP7HPWBQ0EPjlDicF3ZjOXQCAQBmihZtNNuL9tvrf2O2hF4VbXYy', // opti2024
+    password: '$2b$10$Fh4j6cfT.3R1qnBq6GhvX.3MaLPyRuWo40ZQiFNuJ/yYvijwONxya', // Optimotion@2026
     role: 'operator',
     name: 'Operator User'
   },
   {
     id: 3,
     username: 'viewer',
-    password: '$2b$10$ydP7HPWBQ0EPjlDicF3ZjOXQCAQBmihZtNNuL9tvrf2O2hF4VbXYy', // opti2024
+    password: '$2b$10$Fh4j6cfT.3R1qnBq6GhvX.3MaLPyRuWo40ZQiFNuJ/yYvijwONxya', // Optimotion@2026
     role: 'viewer',
     name: 'Viewer User'
   }
